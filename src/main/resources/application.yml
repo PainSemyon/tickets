@@ -8,8 +8,6 @@ spring:
     username: sa
     password:
     driverClassName: org.h2.Driver
-  jpa:
-    database-platform: org.hibernate.dialect.H2Dialect
   h2:
     console:
       enabled: true
@@ -21,3 +19,6 @@ spring:
     schemas: public
     url: ${spring.datasource.url}
     baselineOnMigrate: true
+logging:
+  level:
+    root: ERROR
